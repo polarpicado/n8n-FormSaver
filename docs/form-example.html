@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Formulario Demo</title>
+</head>
+<body>
+  <h1>Enviar datos al FormSaver</h1>
+  <form method="POST" action="http://localhost:5678/webhook/xxxxxx">
+    <label>Nombre:</label>
+    <input type="text" name="nombre" required />
+    <br>
+    <label>Correo:</label>
+    <input type="email" name="correo" required />
+    <br>
+    <label>Mensaje:</label>
+    <textarea name="mensaje"></textarea>
+    <br>
+    <button type="submit">Enviar</button>
+  </form>
+</body>
+</html>
